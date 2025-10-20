@@ -39,10 +39,10 @@ Top Occupations
    ```bash
   git clone https://github.com/yourusername/diwali-consumer-behavior.git
   cd diwali-consumer-behavior
-  ```
+  
 
 2. Install Dependencies
-   ```bash
+```bash
    pip install pandas numpy matplotlib seaborn plotly
 
 3.Run the Notebook
@@ -50,6 +50,6 @@ Top Occupations
     jupyter notebook Sales_Analysis.ipynb
 
 4. View Dashboard
-  Run the notebook cells sequentially.
-  The dashboard visualizations (Plotly) will appear interactively inside Jupyter Notebook.
+     Run the notebook cells sequentially.
+     The dashboard visualizations (Plotly) will appear interactively inside Jupyter Notebook.
 
