@@ -35,10 +35,12 @@ Top 10 States by Revenue
 Top Occupations
 
 ## How to Run the Project
-1. Clone this Repository
+1. Clone this Repository  
+
    ```bash
-  git clone https://github.com/yourusername/diwali-consumer-behavior.git
-  cd diwali-consumer-behavior
+   git clone https://github.com/yourusername/diwali-consumer-behavior.git
+   cd diwali-consumer-behavior
+
   
 
 2. Install Dependencies
@@ -46,7 +48,6 @@ Top Occupations
    pip install pandas numpy matplotlib seaborn plotly
 
 3.Run the Notebook
-```bash
     jupyter notebook Sales_Analysis.ipynb
 
 4. View Dashboard
