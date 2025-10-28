@@ -38,7 +38,7 @@ Top Occupations
 1. Clone this Repository  
 
    ```bash
-   git clone https://github.com/yourusername/diwali-consumer-behavior.git
+   git clone https://github.com/BabliBharara/diwali-consumer-behavior.git
    cd diwali-consumer-behavior
 
   
